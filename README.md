@@ -15,6 +15,17 @@ O fluxo principal do app:
    - 🟢 **Good** → Bom histórico  
 
 ---
+
+## Contexto do Projeto
+
+Esta API é o componente de inferência de uma **plataforma completa de Machine Learning** end-to-end. Para entender como ela se integra com o pipeline de modelagem e o frontend da aplicação, consulte o repositório central:
+
+👉 **[Quantum Finance – Credit Score Project](https://github.com/DanielllCouto/quantum-finance-credit-score-project )**
+
+Nele você encontrará a visão geral da arquitetura, fluxo de CI/CD que orquestra o deploy desta API, e a integração com os demais componentes do projeto.
+
+---
+
 ## Tecnologias e Linguagens Utilizadas  
 
 - **Python 3.10** - Linguagem principal para desenvolvimento do app.  
